@@ -41,3 +41,23 @@ img {
 #Mes-compétences-personnelles li:has(strong) {
   list-style: none;
 }
+#liencv a {
+  color: black;
+}
+@media (min-width: 1024px) {
+  article {
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    display: grid;
+    grid-template-areas: "p1 Aelie";
+    grid-template-columns: 1fr 1fr;
+  }
+  article p {
+    border: none;
+  }
+}
+article p {
+  border-top: 2px solid black;
+  padding-top: 12px;
+}

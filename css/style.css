@@ -1,3 +1,17 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+h1,
+h2,
+h3 {
+  margin: 20px 0;
+}
 figcaption {
   display: none;
 }
@@ -34,7 +48,7 @@ header nav li {
   margin: 10px;
   font-size: 18px;
   background-color: rgb(212, 105, 224);
-  color: white;
+  color: rgb(255, 255, 255);
   border: none;
   transition:
     background-color 0.3s,
@@ -56,4 +70,15 @@ header {
 header section {
   height: 175px;
   background-color: #520a52a1;
+}
+footer p {
+  color: white;
+}
+header a {
+  color: black;
+}
+header nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
 }

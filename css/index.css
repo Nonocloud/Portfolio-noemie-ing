@@ -12,3 +12,44 @@ body {
   text-align: center;
   width: 65vw;
 }
+.photos {
+  grid-area: photos;
+}
+.p1 {
+  grid-area: p1;
+}
+article:nth-of-type {
+  grid-template-areas: "photos p1";
+}
+.p1 {
+  margin: 0 auto;
+  text-align: center;
+}
+figure {
+  margin: 15;
+}
+article {
+  margin: 2rem 0;
+}
+img {
+  width: 75%;
+}
+article {
+  justify-content: center;
+  align-items: center;
+  gap: 5rem;
+  display: grid;
+  grid-template-areas: "p1 photos";
+  grid-template-columns: 3fr 1fr;
+}
+article {
+  background-color: #b661b6a1;
+  padding: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  border-radius: 35px;
+}
+.p1 {
+  margin: 20px 20px;
+  padding: 20px;
+}
