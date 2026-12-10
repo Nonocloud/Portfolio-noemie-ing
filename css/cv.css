@@ -61,3 +61,10 @@ article p {
   border-top: 2px solid black;
   padding-top: 12px;
 }
+main li:has(ul) {
+  list-style: none;
+  margin: 20px;
+}
+nav ul li {
+  margin: 10px;
+}
